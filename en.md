@@ -78,7 +78,6 @@ window.__multiGamePresence.games;        // List of all loaded game names
 </div>
 
 - **Game Diversity:** Retrieves the complete list of Windows games directly from Discord's official CDN (`cdn.discordapp.com/detectables/games.json`).
-- **Playtime Tracking:** Accumulates playtime through the telemetry mechanism (`boost(5000)`), with a maximum limit of 5,000 hours.
 - **Duplicate Prevention:** Stores previously submitted game IDs in `localStorage` (`__multiGamePresence_claimed_ids`) to ensure each simulated game is unique.
 - **Rate Limit Handling:** Automatically retries requests when an HTTP 429 response is encountered.
 - **Zero External Dependencies:** Written entirely in pure JavaScript and can be executed directly in the Discord desktop client's Developer Console (<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>I</kbd>).
