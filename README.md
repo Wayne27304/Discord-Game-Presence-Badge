@@ -67,7 +67,6 @@ window.__multiGamePresence.games;        // 已載入的所有遊戲名稱清單
 </div>
 
 - **遊戲多樣性：** 直接從 Discord 官方 CDN 清單（`cdn.discordapp.com/detectables/games.json`）擷取所有Windows遊戲
-- **遊戲時數：** 透過遙測機制直接累積時數（`boost(5000)`），最高可達 5,000 小時上限。
 - **防重複機制：** 將已送出的遊戲 ID 記錄於 `localStorage`（`__multiGamePresence_claimed_ids`），確保每次模擬的都是新款遊戲
 - **速率限制容錯：** 遇到HTTP429時會重試
 - **零外部相依性：** 純 JavaScript 撰寫，可直接於 Discord 桌面版開發者主控台（<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>I</kbd>）執行。
