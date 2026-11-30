@@ -9,7 +9,8 @@ Traditional Chinese | English
 
 </div>
 
-> [!WARNING] **For Educational and Technical Research Purposes Only:** This script is intended solely for educational purposes and technical research. If you don't mind potentially losing your account, go ahead at your own risk.
+> [!WARNING] 
+> **For Educational and Technical Research Purposes Only:** This script is intended solely for educational purposes and technical research. If you don't mind potentially losing your account, go ahead at your own risk.
 
 ---
 
@@ -21,7 +22,8 @@ Traditional Chinese | English
 
 1. Open the Discord desktop client and press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>I</kbd> (on macOS, press <kbd>Cmd</kbd> + <kbd>Option</kbd> + <kbd>I</kbd>) to open Developer Tools (DevTools).
 
-> [!TIP] If Discord cannot open DevTools, navigate to `%appdata%/discord/settings.json` (Linux: `~/.config/discord/settings.json`) and add the following setting:`"DANGEROUS_ENABLE_DEVTOOLS_ONLY_ENABLE_IF_YOU_KNOW_WHAT_YOU_ARE_DOING": true`
+> [!TIP] 
+> If Discord cannot open DevTools, navigate to `%appdata%/discord/settings.json` (Linux: `~/.config/discord/settings.json`) and add the following setting:`"DANGEROUS_ENABLE_DEVTOOLS_ONLY_ENABLE_IF_YOU_KNOW_WHAT_YOU_ARE_DOING": true`
 >
 > Alternatively, you can use Discord Canary / PTB / Vencord.
 
