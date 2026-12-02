@@ -86,10 +86,11 @@ window.__multiGamePresence.games;        // 已載入的所有遊戲名稱清單
 
 <div align="center">
 
-  ## 授權
+  ## 授權與參考
 
 </div>
 
 本專案採用 [MIT License](License) 授權。
+本專案參考  https://github.com/everyoneexe/discord-game-badge-presence/tree/main
 
 ---
