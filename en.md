@@ -102,3 +102,4 @@ This project is an independent technical experiment and is not affiliated with, 
 </div>
 
 This project is licensed under the MIT License.
+This project references https://github.com/everyoneexe/discord-game-badge-presence/tree/main
